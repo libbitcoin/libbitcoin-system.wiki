@@ -35,15 +35,15 @@ This is a response to [Is Decred censorship-resistant?](https://victorduarte.sit
 ## Impact of Fee Levels
 Decred has a block size limit well below that of Bitcoin (BTC). As a result, with a similar demand for confirmations, we would expect to see significantly higher than Bitcoin per tx average fees. Bitcoin has experienced sustained fee levels over $50. This table shows the 50% orphan rate miner break-even derived from an average non-censored tx fee level. Notice that the fee delta grows significantly with confirmation demand, with no change to the cost.
 
-| Avg. Market Fee (USD/TX) | F_other (DCR/block) | R_base (DCR/block) | Δf (DCR/block) | Fee Increase (%) | Per-TX Fee (DCR/TX) | Per-TX Fee (USD/TX) | Δf_min (DCR/TX) | Censor Loss Rate (DCR/hour, q=1) | Censor APR (%, q=1) |
-|--------------------------|---------------------|--------------------|----------------|------------------|---------------------|---------------------|-----------------|-------------------------------|---------------------|
-| 0.008                    | 0.05                | 1.90               | 1.90           | 3800.0%          | 0.0195              | ~0.31               | 9.5             | 13.31                         | 2.70%               |
-| 0.1                      | 0.625               | 2.475              | 2.475          | 396.0%           | 0.0310              | ~0.50               | 12.375          | 13.31                         | 2.70%               |
-| 0.5                      | 3.125               | 4.975              | 4.975          | 159.2%           | 0.0686              | ~1.10               | 24.875          | 13.31                         | 2.70%               |
-| 1.0                      | 6.25                | 8.10               | 8.10           | 129.6%           | 0.1435              | ~2.30               | 40.5            | 13.31                         | 2.70%               |
-| 10.0                     | 62.5                | 64.35              | 64.35          | 102.96%          | 1.2685              | ~20.30              | 321.75          | 13.31                         | 2.70%               |
-| 50.0                     | 312.5               | 314.35             | 314.35         | 100.592%         | 6.2685              | ~100.30             | 1571.75         | 13.31                         | 2.70%               |
-| 100.0                    | 625.0               | 626.85             | 626.85         | 100.296%         | 12.5185             | ~200.30             | 3134.25         | 13.31                         | 2.70%               |
+| Avg. Market Fee (USD/TX) | F_other (DCR/block) | R_base (DCR/block) | Δf (DCR/block) | Fee Increase (%) | Per-TX Fee (DCR/TX) | Per-TX Fee (USD/TX) | Censor Loss Rate (DCR/hour, q=1) | Censor APR (%, q=1) |
+|--------------------------|---------------------|--------------------|----------------|------------------|---------------------|---------------------|-------------------------------|---------------------|
+| 0.008                    | 0.05                | 1.90               | 1.90           | 3800.0%          | 0.0195              | ~0.31               | 13.31                         | 2.70%               |
+| 0.1                      | 0.625               | 2.475              | 2.475          | 396.0%           | 0.0310              | ~0.50               | 13.31                         | 2.70%               |
+| 0.5                      | 3.125               | 4.975              | 4.975          | 159.2%           | 0.0686              | ~1.10               | 13.31                         | 2.70%               |
+| 1.0                      | 6.25                | 8.10               | 8.10           | 129.6%           | 0.1435              | ~2.30               | 13.31                         | 2.70%               |
+| 10.0                     | 62.5                | 64.35              | 64.35          | 102.96%          | 1.2685              | ~20.30              | 13.31                         | 2.70%               |
+| 50.0                     | 312.5               | 314.35             | 314.35         | 100.592%         | 6.2685              | ~100.30             | 13.31                         | 2.70%               |
+| 100.0                    | 625.0               | 626.85             | 626.85         | 100.296%         | 12.5185             | ~200.30             | 13.31                         | 2.70%               |
 
 ## Streak Misapplication
 
