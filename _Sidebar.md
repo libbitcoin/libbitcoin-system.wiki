@@ -157,3 +157,4 @@
   * [Skynet Friend or Foe](Skynet-Friend-or-Foe)
   * [Altcoin Version Mappings](Altcoin-Version-Mappings)
   * [Altchain Encrypted Keys](Altchain-Encrypted-Private-Keys)
+  * [Decred Censorship Computations](Decred-Censorship-Computations)
