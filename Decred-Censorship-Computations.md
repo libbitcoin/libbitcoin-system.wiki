@@ -38,5 +38,5 @@ The [Is Decred censorship-resistant?](https://victorduarte.site/blog/decred-veto
 
 ## Conclusion
 
-Censorship resistance is limited against a 50% stake censor (α=0.50). Low cost (0 – 2.70% APR) and infeasible fee increases (~3800%) make self-censorship likely, pushing actual 50% censor cost toward 0%. A 60% stake censor increases p to ~0.683, increasing cost upper bound (0 – 3.07% APR), raising miner losses (~68.3%) and therefore fees required for offset (~11,980%), significantly increasing censor advantage. Critically, there is no mechanism by which a majority censor can be evicted by the economy.
+Censorship resistance is limited against a 50% stake censor (α=0.50). Low cost (0 – 2.70% APR) and large fee increases (~3800%) make self-censorship likely, pushing actual 50% censor cost toward 0%. A 60% stake censor increases p to ~0.683, increasing cost upper bound (0 – 3.07% APR), raising miner losses (~68.3%) and therefore fees required for offset (~11,980%), significantly increasing censor advantage. Critically, there is no mechanism by which a majority censor can be evicted by the economy.
 
