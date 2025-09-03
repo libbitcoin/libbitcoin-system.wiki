@@ -1,7 +1,5 @@
 This is a response to [Is Decred censorship-resistant?](https://victorduarte.site/blog/decred-veto/), pertaining to the [Hybrid Mining Fallacy](Hybrid-Mining-Fallacy).
 
-Analysis of cost factors for a censor with 50% stake (α=0.50) inducing miner self-censorship in Decred via ~50% stakeholder (p≈0.50).
-
 ## Input Data
 1. **Stake Share (α)**: 0.50 (20,480 tickets, T=40,960 ticket pool).
 2. **Ticket Price**: ~211 DCR (stake value ≈ 4,320,256 DCR).
