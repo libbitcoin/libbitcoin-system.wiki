@@ -1,7 +1,5 @@
 This is a response to [Is Decred censorship-resistant?](https://victorduarte.site/blog/decred-veto/), pertaining to the [Hybrid Mining Fallacy](Hybrid-Mining-Fallacy).
 
-# Decred Censorship Cost Analysis: 50% Stakeholder
-
 Analysis of cost factors for a censor with 50% stake (α=0.50) inducing miner self-censorship in Decred via ~50% stakeholder (p≈0.50).
 
 ## Input Data
