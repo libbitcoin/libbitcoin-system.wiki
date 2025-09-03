@@ -33,7 +33,7 @@ This is a response to [Is Decred censorship-resistant?](https://victorduarte.sit
 - **Fee Realism**: ~3800% increase or ~9.5 DCR for a targeted TX may be impractical, favoring self-censorship.
 
 ## Impact of Fee Levels
-Decred has a block size limit well below that of Bitcoin (BTC). As a result, with a similar demand for confirmations, we would expect to see significantly higher than Bitcoin per tx average fees. Bitcoin has experienced sustained fee levels over $50. This table shows the 50% orphan rate miner break-even derived from an average non-censored tx fee level. Notice that the fee delta grows significantly with confirmation demand, with no change to the cost.
+Decred has a block size limit well below that of Bitcoin (BTC). As a result, with a similar demand for confirmations, we would expect to see significantly higher than Bitcoin per tx average fees. Bitcoin has experienced sustained fee levels over $50. This table shows the 50% orphan rate miner break-even derived from an average non-censored tx fee level. Notice that the fee delta grows significantly with confirmation demand, with no change to the censor's cost.
 
 | Avg. Market Fee (USD/TX) | F_other (DCR/block) | R_base (DCR/block) | Δf (DCR/block) | Fee Increase (%) | Per-TX Fee (DCR/TX) | Per-TX Fee (USD/TX) | Censor Loss Rate (DCR/hour, q=1) | Censor APR (%, q=1) |
 |--------------------------|---------------------|--------------------|----------------|------------------|---------------------|---------------------|-------------------------------|---------------------|
