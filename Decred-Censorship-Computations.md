@@ -34,7 +34,7 @@ Analysis of cost factors for a censor with 50% stake (α=0.50) inducing miner se
 ## Cost Dynamics
 - **Censor Advantage**: Low cost (0–2.70% APR) enables sustained vetoes, especially if q→0 (self censorship). Censor tolerates ~$1.86M USD/year (DCR=$16).
 - **Miner Pressure**: 50% revenue loss (0.95 DCR/block) pushes self-censorship unless Δf ≥ 1.90 DCR/block (~3800% fee hike, ~$0.31/TX).
-- **Fee Realism**: ~3800% increase or ~9.5 DCR/TX for targeted TXs is impractical, favoring self-censorship.
+- **Fee Realism**: ~3800% increase or ~9.5 DCR/TX on average is impractical, favoring self-censorship.
 
 ## Streak Misapplication
 
