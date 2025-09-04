@@ -45,6 +45,14 @@ Decred has a block size limit well below that of Bitcoin (BTC). As a result, wit
 | 50.0                     | 312.5               | 314.35             | 314.35         | 100.592%         | 6.2685              | ~100.30             | 13.31                         | 2.70%               |
 | 100.0                    | 625.0               | 626.85             | 626.85         | 100.296%         | 12.5185             | ~200.30             | 13.31                         | 2.70%               |
 
+## Zero Sum
+
+Above assumes a hypothetical worst case for the censor - that all blocks/miners include censorable txs. In this case difficulty would eventually adjust and eliminate the cost. However this is counter-incentive. Any miner that censors earns twice the reward by halving half the orphan rate. At that point non-censoring miners are half as efficient and will therefore eventually all go out of business due to the zero sum nature of PoW mining. This is only overcome by a compensating fee differential in censorable txs. This is similar to PoW censorship resistance, however in this case the differential is disproportionate to censor offset, as shown above.
+
+## Stag Hunt Game
+
+In a Stag Hunt, players cooperate for a high payoff (e.g., hunting a stag, akin to all miners resisting censorship) or defect for a lower but safer payoff (e.g., hunting a hare, akin to self-censorship). Self-censoring miners earn 1.90 DCR/block reliably, making defection (q→0) the risk-averse choice, leading to a stable but undesirable equilibrium (censorship succeeds).
+
 ## Streak Misapplication
 
 The [Is Decred censorship-resistant?](https://victorduarte.site/blog/decred-veto/) analysis incorrectly applies ["any-streak" probability](https://ww2.amstat.org/mam/2010/essays/RothmanLeStreaking.pdf) in `probRunAtLeastL(N, P, L)` to assess a censor's ability to sustain vetoes for L consecutive blocks when miners persistently include targeted transactions (q=1). This calculates the chance of at least one L-length veto streak occurring anywhere in 288 blocks (1 day), *overestimating* the censor’s success (e.g., ~90.36% for L=6, α=0.50). In reality, censoring a specific transaction requires vetoing consecutive blocks starting from its inclusion, governed by a geometric probability (p^L ≈ 0.50^6 ≈ 1.56% for L=6). This misapplication actually *increases* the perceived effectiveness of censorship under the assumptions. However, as the above analysis shows, streak analysis is not relevant.
