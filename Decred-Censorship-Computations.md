@@ -39,7 +39,7 @@ This is a response to [Is Decred censorship-resistant?](https://victorduarte.sit
 
 ## Impact of Fee Levels
 
-Decred has a block size limit well below that of Bitcoin (BTC). As a result, with a similar demand for confirmations, we would expect to see significantly higher than Bitcoin per tx average fees. Bitcoin has experienced sustained fee levels over $50. This table shows the 50% orphan rate miner break-even derived from an average non-censored tx fee level. Notice that the fee delta grows significantly with confirmation demand, with no change to the censor's cost.
+Decred has a block size limit well below that of Bitcoin (BTC). As a result, with a similar demand for confirmations, we would expect to see significantly higher than Bitcoin per TX average fees. Bitcoin has experienced sustained fee levels over $50. This table shows the 50% orphan rate miner break-even derived from an average non-censored TX fee level. Notice that the fee delta grows significantly with confirmation demand, with no change to the censor's cost.
 
 | Avg. Market Fee (USD/TX) | F_other (DCR/block) | R_base (DCR/block) | Δf (DCR/block) | Fee Increase (%) | Per-TX Fee (DCR/TX) | Per-TX Fee (USD/TX) | Censor Loss Rate (DCR/hour, q=1) | Censor APR (%, q=1) |
 |--------------------------|---------------------|--------------------|----------------|------------------|---------------------|---------------------|-------------------------------|---------------------|
@@ -53,7 +53,7 @@ Decred has a block size limit well below that of Bitcoin (BTC). As a result, wit
 
 ## Zero Sum
 
-Above assumes a hypothetical worst case for the censor - that all blocks/miners include censorable txs. In this case difficulty would eventually adjust and eliminate the cost of non-conformance. However this is counter-incentive. Any miner that censors earns twice the reward by experiencing half the orphan rate. At that point non-censoring miners are half as efficient and will therefore eventually all go out of business due to the zero sum nature of PoW mining. This is only overcome by a compensating fee differential in censorable txs. This is similar to PoW censorship resistance, however in this case the differential is disproportionate to censor offset, as shown above.
+Above assumes a hypothetical worst case for the censor - that all blocks/miners include censorable TXs. In this case difficulty would eventually adjust and eliminate the cost of non-conformance. However this is counter-incentive. Any miner that censors earns twice the reward by experiencing half the orphan rate. At that point non-censoring miners are half as efficient and will therefore eventually all go out of business due to the zero sum nature of PoW mining. This is only overcome by a compensating fee differential in censorable TXs. This is similar to PoW censorship resistance, however in this case the differential is disproportionate to censor offset, as shown above.
 
 ## Stag Hunt Game
 
