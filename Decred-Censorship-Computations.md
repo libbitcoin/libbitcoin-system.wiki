@@ -66,7 +66,7 @@ Miners face a Multi-Player Stag Hunt with a 50% stakeholder censor (α=0.50, p�
 
 - **Equilibria**: Full cooperation (all C, q=1) resists censorship but risky; full defection (all D, q=0) is stable, risk-dominant.
 - **Mixed Strategy**: Cooperation probability q ≤ 0.5 due to risk dominance.
-- **Dynamics**: Non-censoring miners lose ~0.95 DCR/block (revenue vs. ~1.90 DCR/block costs), driving defection to q=0 or exit.
+- **Dynamics**: Non-censoring miners lose ~0.95 DCR/block (revenue vs. ~1.90 DCR/block costs), driving defection.
 - **Outcome**: Self-censoring miners earn 1.90 DCR/block, pushing censor costs to 0% APR.
 
 ## Streak Misapplication
