@@ -51,23 +51,23 @@ Above assumes a hypothetical worst case for the censor - that all blocks/miners 
 
 ## Stag Hunt Game
 
-In a Stag Hunt, players cooperate for a high payoff (e.g., hunting a stag, akin to all miners resisting censorship) or defect for a lower but safer payoff (e.g., hunting a hare, akin to self-censorship).
+In a Multi-Player Stag Hunt, miners cooperate for a high collective payoff (resisting censorship, akin to hunting a stag) or defect for a safer individual payoff (self-censorship, akin to hunting a hare).
 
-### Payoff Matrix
+### Payoff Matrix (Two-Player Example)
 |              | Cooperate (C) | Defect (D)   |
 |--------------|---------------|--------------|
 | Cooperate (C)| 0.95, 0.95    | 0.95, 1.90   |
 | Defect (D)   | 1.90, 0.95    | 1.90, 1.90   |
 
-- Cooperate: (1 - p) × R_base ≈ 0.95 DCR/block.
+- Cooperate: (1 - p) × R_base ≈ 0.95 DCR/block (multi-player: requires all cooperate).
 - Defect: R_base ≈ 1.90 DCR/block.
 
-Miners face a Stag Hunt game when a 50% stakeholder censor (α=0.50, p≈0.50) vetoes blocks with targeted TXs. They choose to cooperate (non-censoring, include TXs, q>0) or defect (self-censoring, exclude TXs, q=0). Payoffs are expected revenue (DCR/block). The choices are individual, coordination allowed. Global non-defection is the only case in which the censor does not win, but that is an unstable/untenable outcome.
+Miners face a Multi-Player Stag Hunt with a 50% stakeholder censor (α=0.50, p≈0.50) vetoing blocks with targeted TXs. They choose to cooperate (non-censoring, q>0) or defect (self-censoring, q=0). Payoffs are expected revenue (DCR/block) for individual choices, coordination allowed. Full cooperation (q=1) resists censorship but is unstable; any defection drives q→0, sustaining censorship.
 
-- Equilibria: (C, C) resists censorship but risky; (D, D) is stable, risk-dominant.
-- Mixed Strategy: Cooperation probability q ≤ 0.5 due to risk dominance.
-- Dynamics: Non-censoring miners lose ~0.95 DCR/block (revenue vs. ~1.90 DCR/block costs), driving defection to q=0 or exit.
-- Outcome: Self-censoring miners earn 1.90 DCR/block, pushing censor costs to 0% APR.
+- **Equilibria**: Full cooperation (all C, q=1) resists censorship but risky; full defection (all D, q=0) is stable, risk-dominant.
+- **Mixed Strategy**: Cooperation probability q ≤ 0.5 due to risk dominance.
+- **Dynamics**: Non-censoring miners lose ~0.95 DCR/block (revenue vs. ~1.90 DCR/block costs), driving defection to q=0 or exit.
+- **Outcome**: Self-censoring miners earn 1.90 DCR/block, pushing censor costs to 0% APR.
 
 ## Streak Misapplication
 
